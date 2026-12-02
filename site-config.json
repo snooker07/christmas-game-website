@@ -16,7 +16,7 @@
     "description": "Bounce snowballs through numbered Christmas gifts in a festive arcade game for iPhone and iPad.",
     "storeUrl": null,
     "privacyHtmlFile": "src/christmas-breaker-privacy.html",
-    "privacyPracticesReviewed": false
+    "privacyPracticesReviewed": true
   },
   "snowPush": { "storeUrl": null, "releaseStatus": "In development" }
 }
